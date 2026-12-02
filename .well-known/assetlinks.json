@@ -1,11 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.ddarkzi.jjakdefense",
       "sha256_cert_fingerprints": [
-        "76:C8:68:5E:A2:49:17:52:84:3B:6D:87:6C:B2:4A:74:1F:33:DF:37:C9:1D:BC:49:EB:3D:B7:EF:C8:DA:38:C9"
+        "76:C8:68:5E:A2:49:17:52:84:3B:6D:87:6C:B2:4A:74:1F:33:DF:37:C9:1D:BC:49:EB:3D:B7:EF:C8:DA:38:C9",
+        "31:7F:30:49:30:F0:A1:46:69:31:D8:9E:B1:56:2D:8D:44:D4:4A:4E:3C:DB:DB:4A:2E:42:DB:B3:4F:BD:84:CF"
       ]
     }
   }
