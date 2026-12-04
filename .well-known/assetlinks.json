@@ -8,7 +8,9 @@
       "package_name": "io.github.ddarkzi.jjakdefense",
       "sha256_cert_fingerprints": [
         "76:C8:68:5E:A2:49:17:52:84:3B:6D:87:6C:B2:4A:74:1F:33:DF:37:C9:1D:BC:49:EB:3D:B7:EF:C8:DA:38:C9",
-        "31:7F:30:49:30:F0:A1:46:69:31:D8:9E:B1:56:2D:8D:44:D4:4A:4E:3C:DB:DB:4A:2E:42:DB:B3:4F:BD:84:CF"
+        "31:7F:30:49:30:F0:A1:46:69:31:D8:9E:B1:56:2D:8D:44:D4:4A:4E:3C:DB:DB:4A:2E:42:DB:B3:4F:BD:84:CF",
+        "A1:EB:06:F5:BC:B3:62:F6:43:21:7F:1B:24:BE:74:DA:95:E6:24:0B:7C:56:D2:C7:D5:45:1D:A6:AE:AD:4B:41",
+        "60:6A:D3:BA:F9:A0:55:9B:CB:01:4A:41:F3:E1:84:62:15:C7:16:05:F0:06:0E:AF:29:55:E2:AA:0E:AF:18:BA"
       ]
     }
   }
